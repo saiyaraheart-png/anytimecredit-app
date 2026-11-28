@@ -1,21 +1,23 @@
-AnytimeCredit recreated static website
-=====================================
+ANYTIMECREDIT WEBSITE — SEO UPDATE
 
-Files:
-- index.html
-- assets/anytimecredit-logo.jpg
-- assets/anytimecredit-banner.png
-- assets/anytimecredit-promo-square.png
-- assets/anytimecredit-promo-poster.png
+Files included:
+- index.html (updated page title, description, canonical URL, social preview metadata, and Google verification tag)
+- sitemap.xml
+- robots.txt
+- assets/ (logo and promotional images)
 
-Publish on GitHub Pages:
-1. Create a public GitHub repository.
-2. Upload index.html and the complete assets folder (keep the folder structure).
-3. Repository Settings > Pages > Deploy from a branch > main > /(root) > Save.
-4. Wait for GitHub Pages to publish the site.
+UPLOAD TO GITHUB PAGES
+1. Open repository: https://github.com/saiyaraheart-png/anytimecredit-app
+2. Replace the existing index.html with this index.html.
+3. Upload sitemap.xml and robots.txt to the repository root (same level as index.html).
+4. Keep the complete assets folder and its files in the root. Do not rename asset files.
+5. Commit changes. GitHub Pages will redeploy automatically.
 
-Important:
-- This is a recreated layout, not a download of the original site's source code.
-- The rate and fee details shown were transcribed from https://www.anytimecredithot.com/index.html when prepared; verify current figures with the lender before publishing.
-- The phone number 7667142217 was supplied by the requester. Publish it as official support only if the authorisation is valid and current.
-- No Google ranking or indexing is guaranteed. Use Google Search Console after the site is live.
+GOOGLE SEARCH CONSOLE
+1. Open the verified property for https://saiyaraheart-png.github.io/anytimecredit-app/
+2. Open Sitemaps and submit: sitemap.xml
+3. Open URL Inspection, inspect the homepage URL, then use Request Indexing if available.
+4. Indexing and ranking are not guaranteed and can take time.
+
+IMPORTANT
+The page contains product/rate information and a contact number. Verify every detail against current official lender/app documentation and ensure the contact number is authorised before publishing. The recreated site is not the original lender/app website. Do not imply official affiliation unless you have written authorisation. Google Business Profile eligibility is separate and requires a real eligible business with in-person customer contact.

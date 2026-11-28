@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saiyaraheart-png.github.io/anytimecredit-app/sitemap.xml
